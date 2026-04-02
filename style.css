@@ -1,0 +1,51 @@
+body {
+  /* Set your background gradient, font, and text color */
+    background: linear-gradient(to right, #fceabb, #f8b500);
+    font-family: 'Pacifico', cursive;
+    text-align: center;
+    color: #5a3e2b;
+}
+
+h1 {
+  /* Style your main heading — try a Google Font and text-shadow */
+    font-size: 3em;
+    text-shadow: 2px 2px 5px #ffffff;
+}
+
+.poster {
+  /* Add a border, padding, width, and box-shadow */
+    border: 4px dashed #ffb6c1;
+    padding: 20px;
+    width: 60%;
+    margin: 20px auto;
+    background-color: #fffaf0;
+    box-shadow: 0px 4px 15px rgba(0,0,0,0.2);
+    border-radius: 15px;
+}
+
+
+.poster img {
+    border-radius: 10px;
+    margin-top: 10px;
+}
+
+footer {
+  /* Keep it simple — small font, subtle color */
+    font-size: 0.8em;
+    color: #7a6a5a;
+}
+
+.poster:hover {
+    transform: scale(1.05);
+    transition: 0.3s;
+}
+
+h1 {
+    text-shadow: 0 0 10px #ff69b4;
+}
+
+img {
+  width: 300px;
+  height: 300px;
+}
+
